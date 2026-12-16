@@ -13,4 +13,6 @@
 - All input goes through the firmware's message format (`docs/how-it-works.md`), so the keyboard and the ball behave the same.
 - The user wants portfolio pieces to be designed, not just to work (gamification, tactile feel). See the roadmap for next ideas.
 
-**Next:** real-ball test, answer-key fixes, hosting, pass-the-ball mode. See `docs/roadmap.md` and `docs/MASTER_TRACKER.md`.
+**Character (decided 2026-12-16, not in the demo yet):** the ball is the character, eyes only, no mouth; sad eyes on a miss; each streak answer lights one rib white, with an orange glow that grows. Board: https://claude.ai/artifact/BrYHJsBQBAdM5aGxDEPifW (Animations + Colourways).
+
+**Next:** bring the character into the demo, then the real-ball test, answer-key fixes, hosting, pass-the-ball mode. See `docs/roadmap.md` and `docs/MASTER_TRACKER.md`.

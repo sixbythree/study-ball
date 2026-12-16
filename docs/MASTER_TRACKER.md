@@ -26,10 +26,18 @@ Study Ball: the fall 2024 NYU ITP device (firmware, quiz, hardware, media), kept
 - [x] Responsive: laptop and phone layouts
 - [x] Interpreter counts a press only on a short release, which avoids the firmware's hold-also-submits behaviour
 
+### Character design, 2026-12-16
+- [x] Character board (private canvas): https://claude.ai/artifact/BrYHJsBQBAdM5aGxDEPifW
+- [x] Decided: the ball itself is the character (black "Midnight" cap), eyes only, no mouth
+- [x] 12 animations drawn: idle, turn, press, hold, right, wrong (sad eyes), streak, streak lost, celebrate, encourage, doze, wake
+- [x] Streak look: one rib lights white per answer in the streak, plus an orange glow that grows
+- [x] Colourways: Midnight, Snow, Cobalt, Coral, Grape, Mint, Bubblegum (dark eyes on light caps)
+
 ## In progress
 - None
 
 ## Not started
+- [ ] Bring the character into the demo: eyes-only reactions in place of the orange smiley pop-up, sad eyes on a miss, lit ribs as the streak counter, orange glow; keep the mini smiley in the HUD?
 - [ ] Test v2 with the real ball over Bluetooth
 - [ ] Listen through the sounds on a real machine (headless tests had no audio)
 - [ ] Fix question-set answer keys (geometry surface-area key wrong; every trigonometry answer is A; one precalculus row has no letter; garbled LaTeX in precalculus)
