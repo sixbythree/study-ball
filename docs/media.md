@@ -26,7 +26,7 @@ Photos are JPEG copies at 2000 px, re-encoded with all metadata removed (several
 | 2024-12-16_printed-parts.jpg | A bin of printed test parts | sb_scrap.jpeg |
 
 ### drawings/
-Study Button sketches and button logic, Study Ball sketches and line drawings, two coloured section diagrams, and a section drawing with the springs (6 Dec 2024).
+Study Button sketches and button logic, Study Ball sketches and line drawings, two coloured section diagrams (section-colours-1: the three inner-mechanics variants drawn; section-colours-2: the ball closed and open), and a section drawing with the springs (6 Dec 2024).
 
 ### renders/
 Shapr3D renders: the Study Button, three design variants for the inner mechanics (prototypes.png), the ball whole, split open and in section, pressed and unpressed, three renders on a light background, the Winter Show title card, two section views with the 110 mm dimension, and a top cap section (16 Dec 2024).
