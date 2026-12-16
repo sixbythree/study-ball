@@ -1,6 +1,6 @@
 # Study Ball: write-up
 
-Samuel's write-up, typed from the handwritten page ([study-ball-write-up.pdf](study-ball-write-up.pdf), 16 December 2026). Spelling is fixed and the wording is kept. One paragraph marked *added* comes from Samuel the same day and is not on the handwritten page.
+Samuel's write-up, typed from the handwritten page ([study-ball-write-up.pdf](study-ball-write-up.pdf), 16 December 2026). Spelling is fixed (and the show year, written as 2026, corrected to 2024); the wording is kept. One paragraph marked *added* comes from Samuel the same day and is not on the handwritten page.
 
 ## Clear thinking
 
@@ -24,7 +24,7 @@ The digital component followed a trivia model in which math questions could be p
 
 ### Reflection or evidence of the outcome
 
-I was able to complete a fully working prototype of the Study Ball and presented it at the NYU ITP Winter Show of 2024 *(written as 2026 on the page; the show was 15 December 2024)*. The use of the Study Ball offered a tactile connection to the learning objective, supporting the gamification of the process, enhancing the experience. Study Ball was also Bluetooth, and incorporating that feature also supported the mobility and freedom of using the controller.
+I was able to complete a fully working prototype of the Study Ball and presented it at the NYU ITP Winter Show of 2024. The use of the Study Ball offered a tactile connection to the learning objective, supporting the gamification of the process, enhancing the experience. Study Ball was also Bluetooth, and incorporating that feature also supported the mobility and freedom of using the controller.
 
 Study Ball was never truly the device where learning took place, but it was a device where learning was supported. The educational content existed on the digital screen, but Study Ball was the physical bridge that attracted and engaged its users with the learning material.
 
