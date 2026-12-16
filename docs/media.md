@@ -29,7 +29,7 @@ Photos are JPEG copies at 2000 px, re-encoded with all metadata removed (several
 Study Button sketches and button logic, Study Ball sketches and line drawings, two coloured section diagrams, and a section drawing with the springs (6 Dec 2024).
 
 ### renders/
-Shapr3D renders: the Study Button, prototypes, the ball whole, split open and in section, pressed and unpressed, three renders on a light background, the Winter Show title card, two section views with the 110 mm dimension, and a top cap section (16 Dec 2024).
+Shapr3D renders: the Study Button, three design variants for the inner mechanics (prototypes.png), the ball whole, split open and in section, pressed and unpressed, three renders on a light background, the Winter Show title card, two section views with the 110 mm dimension, and a top cap section (16 Dec 2024).
 
 Left out: a 3DPrinterOS screenshot (shows a school email address) and a Shapr3D window capture with the desktop (21 Nov 2024).
 
