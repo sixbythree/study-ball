@@ -14,6 +14,7 @@ Read from the final sketch (`firmware/study_ball_ble`) and the show version of t
 - **Press or hold:** the sketch times every press.
   - A short press (under 300 ms) submits the answer, or moves to the next question.
   - Holding for more than 500 ms switches to subject select. Turning then picks one of seven subjects. A short press goes back to answering.
+- **Press or release:** the mode change runs when the button is released, not when it goes down: only then is the hold time known, so a short press and a long hold can be told apart. Leaving subject select is also handled on release, so it doesn't change the question as well. Getting this placement right fixed a long-running glitch.
 - **Counter range:** 0–3 when answering (A–D), 0–6 when choosing a subject. It wraps around in both directions.
 - **Bluetooth LE:** the board advertises as "Study Ball" with one service and one string characteristic (`4beab14c-1b6e-4b7c-9eaa-fc4185257b6b`, read + notify, up to 31 characters). While a browser is connected it writes the current state about every 100 ms.
 
