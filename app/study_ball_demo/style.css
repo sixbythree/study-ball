@@ -1,0 +1,92 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #1f3bff;
+  font-family: Nunito, system-ui, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+canvas {
+  display: block;
+}
+
+.dock {
+  position: fixed;
+  right: 18px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#status {
+  margin-right: 4px;
+  font-weight: 700;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.dock button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.22);
+  color: #fff;
+  font: 800 13px Nunito, system-ui, sans-serif;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.15s, transform 0.1s;
+}
+
+.dock button:hover {
+  background: rgba(0, 0, 0, 0.34);
+}
+
+.dock button:active {
+  transform: scale(0.95);
+}
+
+.dock button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.dock button.on {
+  background: #fff;
+  color: #111;
+}
+
+.dock svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#sound svg path:first-child {
+  fill: currentColor;
+}
+
+#sound .mute {
+  display: none;
+}
+
+#sound.off .mute {
+  display: inline;
+}
+
+#sound.off .wave {
+  display: none;
+}

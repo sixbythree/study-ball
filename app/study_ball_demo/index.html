@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Study Ball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.min.js"></script>
+    <!-- Web Bluetooth helper, only used when the ball is connected -->
+    <script src="https://unpkg.com/p5ble@0.0.4/dist/p5.ble.js"></script>
+  </head>
+  <body>
+    <div class="dock">
+      <span id="status"></span>
+      <button id="sound" type="button" aria-label="Sound on or off (M)" title="Sound (M)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" />
+          <path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" />
+          <path class="mute" d="M16 9l6 6M22 9l-6 6" />
+        </svg>
+      </button>
+      <button id="connect" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 5V2l5 5L7 17" /></svg>
+        <span>Connect ball</span>
+      </button>
+    </div>
+
+    <script src="sound.js"></script>
+    <script src="input.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
