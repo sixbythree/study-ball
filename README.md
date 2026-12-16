@@ -2,7 +2,7 @@
 
 A study device you hold in your hand. Turn the top half to choose an answer, press it down to submit, and hold it down to change subject. An Arduino inside reads a rotary encoder and a push button and sends what you do over Bluetooth LE to a p5.js quiz in the browser, which asks the questions and keeps score. There are 699 multiple-choice questions in seven subjects. Everything sits in a 110 mm 3D-printed sphere designed in Shapr3D.
 
-It started as a button that asked math questions (the midterm "Study Button", October 2024) and became a ball for the final. It was shown at the ITP Winter Show on 15 December 2024. Built in fall 2024 for Introduction to Physical Computing and ICM at NYU ITP.
+It was made with the students Samuel was tutoring in mind: a way to practise a topic without having to come up with the practice problems on the spot. It started as a button that asked math questions (the midterm "Study Button", October 2024) and became a ball for the final. It was shown at the ITP Winter Show on 15 December 2024. Built in fall 2024 for Introduction to Physical Computing and ICM at NYU ITP.
 
 | Folder | What's in it |
 | --- | --- |
@@ -12,7 +12,7 @@ It started as a button that asked math questions (the midterm "Study Button", Oc
 | [app/study_ball_ble](app/study_ball_ble/) | The quiz shown at the Winter Show: p5.js + p5.ble (Web Bluetooth), seven question sets as CSV. |
 | [app/study_ball_serial](app/study_ball_serial/) | The quiz's serial beta (5 December 2024), using p5.serialport. |
 | [hardware](hardware/) | STL files for the final ball (top cap, bottom cap, rotation ring) and the midterm button. |
-| [docs](docs/) | [How it works](docs/how-it-works.md), the [project description](docs/description.md), concept and section sketches (PDF) and a [list of the media](docs/media.md). |
+| [docs](docs/) | Write-up ([typed](docs/writeup.md), [handwritten PDF](docs/study-ball-write-up.pdf)), [how it works](docs/how-it-works.md), the [project description](docs/description.md), concept and section sketches (PDF) and a [list of the media](docs/media.md). |
 | [original](original/) | Build and show photos (`photos/`), sketches and diagrams (`drawings/`), Shapr3D renders (`renders/`) and clips (`videos/`, 720p) from fall 2024. |
 
 ## Running it
