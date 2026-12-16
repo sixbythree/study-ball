@@ -19,7 +19,7 @@ Photos are JPEG copies at 2000 px, re-encoded with all metadata removed (several
 | 2024-11-16_encoder-in-rotation-ring.jpg | Rotary encoder on a small board inside the white rotation ring | 1F31F7FB…jpeg |
 | 2024-11-22_shell-and-base-plate.jpg | Black printed shell next to the base plate with the encoder board | 6A3673A2…jpeg |
 | 2024-11-26_encoder-knob-on-board.jpg | Encoder knob mounted on the protoboard over the Arduino | EC895BF8…jpeg |
-| 2024-12-08_board-wiring.jpg | Arduino and protoboard held up for wiring | IMG_2664.jpeg |
+| 2024-12-08_board-wiring.jpg | **The heart of Study Ball:** the Arduino and protoboard stack that sits inside and controls everything | IMG_2664.jpeg |
 | 2024-12-10_finished-ball.jpg | Black top, white bottom, on its stand | IMG_2699.jpeg |
 | 2024-12-13_assembly.jpg | Electronics going into the white bottom cap | IMG_2724.jpeg |
 | 2024-12-15_winter-show-1…3.jpg | ITP Winter Show: the ball in use in front of the quiz screen | DSC_7992, 7993, 7997 |
