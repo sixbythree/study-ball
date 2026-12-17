@@ -12,5 +12,9 @@
 - **Pass-the-ball group mode:** players take turns with the ball, with a scoreboard (the write-up pitches group study)
 - **Subject ladder:** arithmetic → algebra → precalculus → trigonometry → calculus; mastering one opens the next
 - **Explanations:** a CSV column shown after a wrong answer
-- **Timed sprint mode** (optional, never the default)
+- **Shot clock mode** (optional, never the default): a clock on each question that shows how long you have left to answer. The time allowed depends on how hard the question is, so difficulty has to be assessed first:
+  - add a `Difficulty` column to the CSVs (e.g. 1–3), set from reading length, how many steps the working takes, and the subject's level (arithmetic → calculus)
+  - turn difficulty into seconds (a base time plus reading time, more for harder questions)
+  - later, tune the times from real answer times (median time to a right answer per question)
+  - fits the ball: a ticking sound and a ring draining around the ball; a miss on time counts as wrong and the question comes back as usual
 - Set up versioning (`vinit`)

@@ -45,6 +45,6 @@ Study Ball: the fall 2024 NYU ITP device (firmware, quiz, hardware, media), kept
 - [ ] Pass-the-ball group mode
 - [ ] Subject ladder: mastering one subject opens the next
 - [ ] Explanation column in the CSVs, shown on wrong answers
-- [ ] Optional timed sprint mode
+- [ ] Shot clock mode (optional): time per question set by difficulty; needs a difficulty rating for each question first
 - [ ] First-run tip that points out the hold / S key
 - [ ] Set up versioning (`vinit`)
